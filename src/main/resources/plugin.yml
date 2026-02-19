@@ -1,0 +1,70 @@
+name: ${name}
+version: ${version}
+main: com.mathrabbit1028.yutnori.YutnoriPlugin
+api-version: "1.21.1"
+author: mathrabbit1028
+
+commands:
+  yut:
+    description: Yutnori test command
+    usage: /yut [board|save|load|setpiece|remove|start|skip|give|throw]
+    children:
+      board:
+        description: 보드 위치를 실행한 플레이어 근처로 정하기
+        usage: /yut board
+        permission: yutnori.board
+      save:
+        description: 현재 게임 상태를 저장
+        usage: /yut save
+        permission: yutnori.save
+      load:
+        description: 저장된 게임 상태 불러오기
+        usage: /yut load
+        permission: yutnori.load
+      setpiece:
+        description: 말에 사용할 블록 설정
+        usage: /yut setpiece <block>
+        permission: yutnori.setpiece
+      remove:
+        description: 게임에서 자신 제외
+        usage: /yut remove
+        permission: yutnori.remove
+      start:
+        description: 새 게임 시작
+        usage: /yut start
+        permission: yutnori.start
+      skip:
+        description: 큐의 가장 앞에 있는 것 지우기
+        usage: /yut skip
+        permission: yutnori.skip
+      give:
+        description: 윷 지급
+        usage: /yut give <probability> <amount>
+        permission: yutnori.give
+      throw:
+        description: 윷을 던지는 GUI 오픈
+        usage: /yut throw
+        permission: yutnori.throw
+    permission: yutnori.use
+
+permissions:
+  yutnori.use:
+    default: true
+  yutnori.board:
+    default: op
+  yutnori.save:
+    default: op
+  yutnori.load:
+    default: op
+  yutnori.setpiece:
+    default: true
+  yutnori.remove:
+    default: true
+  yutnori.start:
+    default: op
+  yutnori.skip:
+    default: op
+  yutnori.give:
+    default: op
+  yutnori.throw:
+    default: true

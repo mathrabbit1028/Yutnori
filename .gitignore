@@ -1,0 +1,14 @@
+.gradle
+.kotlin
+.vscode
+build
+server/*
+!server/paper.jar
+!server/run.sh
+!server/restart.sh
+!server/stop.sh
+!server/start.sh
+!server/server.properties
+!server/eula.txt
+!server/spigot.yml
+.DS_Store
